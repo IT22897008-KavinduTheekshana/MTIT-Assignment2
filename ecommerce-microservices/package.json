@@ -1,0 +1,16 @@
+{
+  "name": "ecommerce-microservices",
+  "version": "1.0.0",
+  "description": "A fully functional microservices architecture for an E-commerce / Shopping platform built with **Node.js** and **Express**.   Each service runs independently, owns its own in-memory data store, and exposes Swagger API documentation.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "pptxgenjs": "^4.0.1"
+  }
+}
